@@ -60,6 +60,7 @@
 - [Notionlytics](https://notionlytics.com/) - Find out who visits your Notion pages.
 - [Wunderpresentation](https://wunderpresentation.com/) - Create and run interactive presentation slides in no time
 - [Whalesync](https://www.whalesync.com/) - Whalesync is the no-code data tool for builders. Automatically create a two-way sync between tools like Airtable, Webflow, and Notion.
+- [Revenue Scout](https://revenuescout.ai/connectors#notion) - Send selected social sales leads and their source context to a shared Notion database.
 - [Notion.so Faster & Responsive Popup](https://chrome.google.com/webstore/detail/notionso-faster-responsiv/leadcilhbmibbkgbnjgmmnfgnnhmeddk/) - Have a better notion.so experience, less transitions and responsiveness
 - [NotionQL](https://notionql.com/) - Deploy a GraphQL API for your Notion Workspace
 - [Notion Metrics](https://notionmetrics.com/) - Your most important metrics,
