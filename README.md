@@ -114,6 +114,7 @@ live in Notion pages
 - [Notionery](https://notionery.com/) - Discover the very best Notion templates, products, and more.
 - [Notion Things](https://notionthings.com/) - Productivity blog about using Notion in everyday life with template repository.
 - [Indie Hacker Toolkit](https://github.com/Wittlesus/indie-hacker-toolkit) - Notion templates for solo founders: SaaS launch checklist, revenue tracker, content calendar, feedback system, pricing worksheet.
+- [2027 Money Planner](https://horse-grin-393.notion.site/2027-Money-Planner-429be64f0d6d81cf9542ebc6e32a9920) - Free one-page budget, savings goals and debt payoff template that works on the free Notion plan.
 
 ## Articles/Blogs
 
