@@ -39,7 +39,7 @@
 
 ## Tools
 
-- [Podcast to Notion Skill](https://github.com/JinghaoZhao/podcast-to-notion-skill) - Local-first Apple Silicon AI agent skill that transcribes podcasts (Apple Podcasts, RSS, Spotify, YouTube, Xiaoyuzhou) and syncs Podwise-style bilingual notes via Notion MCP.
+- [Podcast Agent Skill](https://github.com/JinghaoZhao/podcast-agent-skill) - Universal local-first AI agent skill that transcribes podcasts from 15+ platforms (MLX + faster-whisper, zero ASR keys) and syncs Podwise-style 9-language bilingual notes via Notion MCP/API (plus Obsidian, Readwise, Logseq, Anki).
 - [Mk Notes](https://github.com/Myastr0/mk-notes) - Sync your local Markdown files seamlessly to Notion, keep writing in Markdown and let Mk Notes handle the integration.
 - [Notis.ai](https://notis.ai) - Voice-powered copilot for Notion that captures, organizes, and finds anything in your Notion workspace - right from your favorite messaging app (WhatsApp, Telegram).
 - [Latwy](https://latwy.co) - Automatically sync your financial transactions and balances in Notion. 
