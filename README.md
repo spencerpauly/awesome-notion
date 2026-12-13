@@ -45,6 +45,7 @@
 - [SyncBank](https://www.syncbank.app) - Automatically syncs your financial transactions in Notion and more. One-time payment with self-hosted option.
 - [Heading Image Generator](https://engine.so/heading-image-generator-for-notion/) - Instantly create header graphics that you can easily copy/paste into Notion
 - [Notion Enhancer](https://github.com/notion-enhancer/notion-enhancer) - Extension to Notion that adds numerous highly requested features such as tabs, custom width pages, and themes.
+- [Notion Web Clipper](https://sameerbajaj.com/tools/notion-web-clipper) - Chrome extension to clip web pages into structured Notion databases with smart metadata extraction and custom properties.
 - [Notion Web Clipper](https://chrome.google.com/webstore/detail/notion-web-clipper/knheggckgoiihginacbkhaalnibhilkk?hl=en) - Chrome extension that lets you bookmark any website into Notion.
 - [Page2AI](https://github.com/igorsaevets/page2ai-extension) - Free open-source Chrome extension converting webpages to clean Markdown for pasting into Notion. Handles hidden code tabs (Python/TS/cURL), MDX/JSX, rich frontmatter. 100% local, MIT.
 - [Notion Boost](https://chrome.google.com/webstore/detail/notion-boost/eciepnnimnjaojlkcpdpcgbfkpcagahd?hl=en) - Chrome extension in the vein of Notion Enhancer.
