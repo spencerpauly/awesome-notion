@@ -98,6 +98,7 @@ live in Notion pages
 - [Habit Genius](https://www.habit-genius.com/) - A Habit Tracker Widget for Notion
 - [Free widgets for Notion](https://www.laurieherault.com/free-notion-widget) Free widgets for Notion
 - [notion-shopsavvy](https://github.com/shopsavvy/notion-shopsavvy) - Track product prices in Notion databases with live pricing data from ShopSavvy.
+- [CleanTimer Notion Widget](https://cleantimer.app/notion-pomodoro-widget/) - Free, no-signup embeddable Pomodoro and shrinking-disk visual timer widget with built-in brown noise.
 
 ## Websites and Communities
 
