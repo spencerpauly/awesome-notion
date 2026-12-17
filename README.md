@@ -36,7 +36,7 @@
 - [Typedream](https://typedream.com/) - Build web pages, customize them, and even connect your existing Notion database without code.
 - [Notion Dog](https://github.com/notiondog/notion.dog) - The easiest way to build simple, powerful websites with nothing but Notion.
 - [NoteHost](https://github.com/velsa/notehost) - Free Hosting for your Notion Pages on your custom domain.
-- [REPO THEM]((https://github.com/maewills/repo-them-cms) - Open-source Next.js template powered by Notion, built-in blog, pricing page, and Shopify/Printify
+- [REPO THEM](https://github.com/maewills/repo-them-cms) - Open-source Next.js template powered by Notion, built-in blog, pricing page, and Shopify/Printify
 
 
 ## Tools
