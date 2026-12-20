@@ -126,6 +126,7 @@ live in Notion pages
 - [Trading Ledger](https://github.com/cruisekkk/trading-ledger) - Notion trading-journal template with a Claude skill that records each trade with its stated entry reason and runs weekly reviews.
 - [Indie Hacker Toolkit](https://github.com/Wittlesus/indie-hacker-toolkit) - Notion templates for solo founders: SaaS launch checklist, revenue tracker, content calendar, feedback system, pricing worksheet.
 - [AI-Augmented Notion Workspace](https://www.notion.com/templates/ai-augmented-workspace) - Workspace for day-to-day work with AI: a 51-prompt library, SOPs, and a session-memory workflow that carries context between ChatGPT/Claude chats.
+- [USMLE Dedicated Study Tracker](https://github.com/ACs-del/stepscorecalc-toolkit/blob/main/notion-template/usmle-dedicated-study-tracker.md) - Free MIT-licensed Markdown template importable into Notion with an NBME practice score log, 8-subject CMS checklist, and weekly reflection prompts.
 
 ## Articles/Blogs
 
