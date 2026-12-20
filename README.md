@@ -126,6 +126,7 @@ live in Notion pages
 - [Trading Ledger](https://github.com/cruisekkk/trading-ledger) - Notion trading-journal template with a Claude skill that records each trade with its stated entry reason and runs weekly reviews.
 - [Indie Hacker Toolkit](https://github.com/Wittlesus/indie-hacker-toolkit) - Notion templates for solo founders: SaaS launch checklist, revenue tracker, content calendar, feedback system, pricing worksheet.
 - [AI-Augmented Notion Workspace](https://www.notion.com/templates/ai-augmented-workspace) - Workspace for day-to-day work with AI: a 51-prompt library, SOPs, and a session-memory workflow that carries context between ChatGPT/Claude chats.
+- [SaaS OS — MRR, Churn & Runway (2027)](https://hennak6.gumroad.com/l/notion-saas-os-mrr-churn-runway) - A Notion workspace for SaaS founders: customer CRM, MRR events ledger, monthly KPI log, churn log, growth experiments and investor updates.
 
 ## Articles/Blogs
 
