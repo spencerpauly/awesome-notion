@@ -126,6 +126,7 @@ live in Notion pages
 - [Trading Ledger](https://github.com/cruisekkk/trading-ledger) - Notion trading-journal template with a Claude skill that records each trade with its stated entry reason and runs weekly reviews.
 - [Indie Hacker Toolkit](https://github.com/Wittlesus/indie-hacker-toolkit) - Notion templates for solo founders: SaaS launch checklist, revenue tracker, content calendar, feedback system, pricing worksheet.
 - [AI-Augmented Notion Workspace](https://www.notion.com/templates/ai-augmented-workspace) - Workspace for day-to-day work with AI: a 51-prompt library, SOPs, and a session-memory workflow that carries context between ChatGPT/Claude chats.
+- [SOP Template](https://codexum.ai/sop-template/?utm_source=github&utm_medium=referral&utm_campaign=awesome-notion) - Free standard operating procedure template in Markdown that pastes straight into a Notion page: purpose, scope, roles, steps, quality checks and revision history.
 
 ## Articles/Blogs
 
