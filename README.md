@@ -98,6 +98,7 @@ live in Notion pages
 - [Habit Genius](https://www.habit-genius.com/) - A Habit Tracker Widget for Notion
 - [Free widgets for Notion](https://www.laurieherault.com/free-notion-widget) Free widgets for Notion
 - [notion-shopsavvy](https://github.com/shopsavvy/notion-shopsavvy) - Track product prices in Notion databases with live pricing data from ShopSavvy.
+- [Web2MD Markdown to Rich Text](https://web2md.org/markdown-to-rich-text) - Free browser tool that renders Markdown and copies it as rich text, for pasting formatted content into Notion, Google Docs, Word or email.
 
 ## Websites and Communities
 
