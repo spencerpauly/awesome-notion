@@ -98,6 +98,7 @@ live in Notion pages
 - [Habit Genius](https://www.habit-genius.com/) - A Habit Tracker Widget for Notion
 - [Free widgets for Notion](https://www.laurieherault.com/free-notion-widget) Free widgets for Notion
 - [notion-shopsavvy](https://github.com/shopsavvy/notion-shopsavvy) - Track product prices in Notion databases with live pricing data from ShopSavvy.
+- [NCF](https://github.com/xliking/NCF) - Highlight any web page into Notion with a userscript backed by a single-file Cloudflare Worker in your own account, plus AI summaries, RAG, image hosting and disposable email.
 
 ## Websites and Communities
 
