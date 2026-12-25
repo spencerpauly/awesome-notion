@@ -126,6 +126,7 @@ live in Notion pages
 - [Trading Ledger](https://github.com/cruisekkk/trading-ledger) - Notion trading-journal template with a Claude skill that records each trade with its stated entry reason and runs weekly reviews.
 - [Indie Hacker Toolkit](https://github.com/Wittlesus/indie-hacker-toolkit) - Notion templates for solo founders: SaaS launch checklist, revenue tracker, content calendar, feedback system, pricing worksheet.
 - [AI-Augmented Notion Workspace](https://www.notion.com/templates/ai-augmented-workspace) - Workspace for day-to-day work with AI: a 51-prompt library, SOPs, and a session-memory workflow that carries context between ChatGPT/Claude chats.
+- [RichSignal Trading Journal: Starter](https://unequaled-buffet-bdf.notion.site/RichSignal-Trading-Journal-Free-Starter-43fe17ac45178124a8edd18f8193397f) - Free Notion trading journal template with a 22-property trade log, four views, weekly review page and pre-trade risk checklist.
 
 ## Articles/Blogs
 
