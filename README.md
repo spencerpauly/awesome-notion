@@ -98,6 +98,7 @@ live in Notion pages
 - [Habit Genius](https://www.habit-genius.com/) - A Habit Tracker Widget for Notion
 - [Free widgets for Notion](https://www.laurieherault.com/free-notion-widget) Free widgets for Notion
 - [notion-shopsavvy](https://github.com/shopsavvy/notion-shopsavvy) - Track product prices in Notion databases with live pricing data from ShopSavvy.
+- [Enhanciar](https://enhanciar.in/?utm_source=awesome-notion&utm_medium=listing&utm_campaign=awesome-notion) - Ask questions across your Notion, Slack, Gmail and Drive and get an answer with a link to each source.
 
 ## Websites and Communities
 
