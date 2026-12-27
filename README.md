@@ -98,6 +98,7 @@ live in Notion pages
 - [Habit Genius](https://www.habit-genius.com/) - A Habit Tracker Widget for Notion
 - [Free widgets for Notion](https://www.laurieherault.com/free-notion-widget) Free widgets for Notion
 - [notion-shopsavvy](https://github.com/shopsavvy/notion-shopsavvy) - Track product prices in Notion databases with live pricing data from ShopSavvy.
+- [Sheets to Notion Starter](https://github.com/kobatolab-lab/sheets-to-notion-starter) - Google Apps Script starter that syncs rows from a Google Sheet to a Notion page as a bulleted list on a daily time-driven trigger, without Zapier.
 
 ## Websites and Communities
 
